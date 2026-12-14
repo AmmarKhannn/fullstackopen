@@ -1,0 +1,23 @@
+### Login
+POST http://localhost:3001/api/login
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "password"
+}
+
+### Get blogs (paste token from login response)
+GET http://localhost:3001/api/blogs
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### Create blog
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+Authorization: Bearer YOUR_TOKEN_HERE
+
+{
+  "title": "A blog created from REST Client",
+  "author": "Moiz",
+  "url": "https://example.com"
+}

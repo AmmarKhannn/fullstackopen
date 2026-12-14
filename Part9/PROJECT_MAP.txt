@@ -1,0 +1,12 @@
+Root layout required by the uploaded Part 9 instructions:
+.github/
+.gitignore
+flightdiaries/
+healthapp/
+healthapp-tests/
+patientor/
+patientor-api-tests/
+patientor-tests/
+course/ (Exercise 17–18 project added alongside required projects)
+
+All applications have their own package.json and install independently.

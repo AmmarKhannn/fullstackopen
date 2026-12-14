@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+cypress/videos/
+cypress/screenshots/
+.env
+cypress.env.json

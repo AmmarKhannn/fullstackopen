@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phonebook | Full Stack Open</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="shell"><header><div class="eyebrow">FULL STACK OPEN · PART 3</div><h1>Phonebook</h1><p class="sub">A clean contact manager powered by Node.js, Express and MongoDB.</p></header>
+<section class="panel"><h2>Add a new contact</h2><form id="person-form"><label>Name<input name="name" id="name" placeholder="e.g. Grace Hopper" required minlength="3"></label><label>Phone number<input name="number" id="number" placeholder="e.g. 030-1234567" required></label><button type="submit">Add contact</button></form><p id="notice" role="status"></p></section>
+<section class="panel"><div class="list-head"><h2>Contacts</h2><span id="count">0 contacts</span></div><label class="search-label">Search<input id="filter" placeholder="Search by name or number"></label><div id="people" class="people"></div></section>
+<footer>Full Stack Open · Part 3 · Phonebook backend</footer></main><script src="/app.js"></script></body></html>

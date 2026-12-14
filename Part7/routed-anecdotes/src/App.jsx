@@ -1,0 +1,3 @@
+import { Route, Routes } from 'react-router-dom'
+import { About, AnecdoteDetail, AnecdoteList, CreateNew, Footer, Menu } from './components'
+export default function App() { return <main><h1>Software anecdotes</h1><Menu/><Routes><Route path="/" element={<AnecdoteList/>}/><Route path="/create" element={<CreateNew/>}/><Route path="/about" element={<About/>}/><Route path="/anecdotes/:id" element={<AnecdoteDetail/>}/><Route path="*" element={<p>Page not found</p>}/></Routes><Footer/></main> }

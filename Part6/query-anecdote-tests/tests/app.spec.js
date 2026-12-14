@@ -1,0 +1,3 @@
+import {test,expect} from '@playwright/test'
+test('Query anecdotes load and vote',async({page})=>{await page.goto('http://127.0.0.1:5174');await expect(page.getByRole('heading',{name:'Query Anecdotes'})).toBeVisible();await expect(page.getByTestId('anecdote').first()).toBeVisible();await page.getByRole('button',{name:'Vote'}).first().click();await expect(page.getByTestId('notification')).toContainText('You voted for:')})
+test('server failure displays error state',async({page})=>{await page.route('http://localhost:3002/anecdotes',route=>route.abort());await page.goto('http://127.0.0.1:5174');await expect(page.getByRole('alert')).toBeVisible()})

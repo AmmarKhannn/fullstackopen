@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": "pjvo88yo3",
+      "name": "Moiz",
+      "username": "moiz",
+      "passwordHash": "$2a$12$mC5OgnwRjSUyTRPfp5mPvevPErUQN78GC7cMYl4yQrxEG5WyZMD3S",
+      "blogs": [
+        "96cgot1yd"
+      ]
+    },
+    {
+      "id": "yakr8qdj5",
+      "name": "Admin",
+      "username": "admin",
+      "passwordHash": "$2a$10$x5O3gAn2lX2HLVXY4zqnNevK/TVWIbcfZ4fjoNCLxBMyrWjGlBKFG",
+      "blogs": []
+    }
+  ],
+  "blogs": [
+    {
+      "id": "96cgot1yd",
+      "title": "impact of AI in daily life",
+      "author": "joseph henery",
+      "url": "www.ai.com",
+      "likes": 1,
+      "userId": "pjvo88yo3",
+      "comments": [
+        {
+          "id": "cs9cyvqa0",
+          "comment": "nice"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "anecdotes": [
+    {
+      "id": "1",
+      "content": "If it hurts, do it more often.",
+      "votes": 0
+    },
+    {
+      "id": "2",
+      "content": "Premature optimization is the root of all evil.",
+      "votes": 0
+    },
+    {
+      "id": "3",
+      "content": "First, solve the problem. Then, write the code.",
+      "votes": 0
+    },
+    {
+      "id": "4",
+      "content": "Debugging is twice as hard as writing the code in the first place.",
+      "votes": 0
+    },
+    {
+      "content": "word",
+      "votes": 0,
+      "id": "nJ4VDvg"
+    },
+    {
+      "content": "nmbnbmn",
+      "votes": 0,
+      "id": "CghpGYi"
+    },
+    {
+      "content": "vmware",
+      "votes": 0,
+      "id": "f0xDXcp"
+    }
+  ]
+}

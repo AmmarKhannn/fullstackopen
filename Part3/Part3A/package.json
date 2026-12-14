@@ -1,0 +1,16 @@
+{
+  "name": "part3a-phonebook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full Stack Open Part 3 phonebook backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {}
+}
