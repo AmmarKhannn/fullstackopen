@@ -1,9 +1,0 @@
-import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { blogsApi } from '../services/api'
-import { useNotificationStore,useUserStore } from '../stores'
-export default function Blog({blog,onChanged}){const [expanded,setExpanded]=useState(false);const [comment,setComment]=useState('');const user=useUserStore(s=>s.user);const notify=useNotificationStore(s=>s.showNotification)
-const like=async()=>{try{await blogsApi.update(blog.id,{likes:blog.likes+1});onChanged();notify('Blog liked')}catch(e){notify(e.response?.data?.error||'Could not like blog','error')}}
-const remove=async()=>{if(!window.confirm(`Remove ${blog.title}?`))return;try{await blogsApi.remove(blog.id);onChanged();notify('Blog removed')}catch(e){notify(e.response?.data?.error||'Could not remove blog','error')}}
-const addComment=async e=>{e.preventDefault();if(!comment.trim())return;try{await blogsApi.comment(blog.id,comment);setComment('');onChanged();notify('Comment added')}catch(e){notify('Could not add comment','error')}}
-return <article className="blog-card"><div className="blog-summary"><div><strong>{blog.title}</strong><span className="muted"> by {blog.author}</span></div><button className="secondary" onClick={()=>setExpanded(!expanded)}>{expanded?'hide':'view'}</button></div>{expanded&&<div className="blog-details"><p><a href={blog.url} target="_blank" rel="noreferrer">{blog.url}</a></p><p>Likes: <strong>{blog.likes}</strong> <button onClick={like}>like</button></p><p>Added by: {blog.user?.name||'Unknown'}</p>{user?.id===blog.userId&&<button className="danger" onClick={remove}>remove</button>}<h4>Comments</h4><ul>{(blog.comments||[]).map(c=><li key={c.id}>{c.comment}</li>)}</ul><form onSubmit={addComment} className="inline-form"><input value={comment} onChange={e=>setComment(e.target.value)} placeholder="Write a comment"/><button>add comment</button></form></div>}</article>}
