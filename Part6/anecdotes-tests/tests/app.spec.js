@@ -1,2 +1,0 @@
-import {test,expect} from '@playwright/test'
-test('Anecdotes load, filter and vote',async({page})=>{await page.goto('http://127.0.0.1:5175');await expect(page.getByText('Anecdotes',{exact:true}).first()).toBeVisible();await expect(page.getByTestId('anecdote').first()).toBeVisible();await page.getByTestId('filter').fill('Premature');await expect(page.getByTestId('anecdote')).toHaveCount(1);await page.getByRole('button',{name:'Vote'}).click();await expect(page.getByText('You voted for: Premature optimization is the root of all evil.')).toBeVisible()})

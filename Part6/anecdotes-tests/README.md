@@ -1,1 +1,0 @@
-# Browser tests\n\nStart `anecdotes` JSON Server (`npm run server`) and Vite (`npm run dev`) in separate terminals. Then install dependencies here, install Chromium, and run `npm test`.\n

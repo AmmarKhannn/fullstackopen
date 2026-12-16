@@ -1,1 +1,0 @@
-# Browser tests\n\nRun `npm install`, `npx playwright install chromium`, then start `unicafe` with `npm run dev` in another terminal and run `npm test`.\n
